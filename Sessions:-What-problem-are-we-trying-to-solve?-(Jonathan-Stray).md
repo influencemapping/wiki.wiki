@@ -13,7 +13,7 @@ _What problems are we trying to solve? Why are there so many failed tools and so
 		*Requires API’s + standardization
 * 	Workflow definitions 
 	
-Sustainability:
+**Sustainability**:
 * Why are we writing code? What’s wrong with (every) commercial system?
 * Grants are not a great long term funding model
 * Business models
