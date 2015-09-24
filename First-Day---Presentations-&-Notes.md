@@ -1,19 +1,19 @@
-London Conference Notes
-FIRST DAY
-9/40 What problem are we trying to solve? (Jonathan Stray)
-What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model
-Multiple ongoing platforms projects
-Nothing interoperates (Ej: OC <-> Investigative Dashboard), protocol or even the concept
-Duplication of expensive work (Overview: 655k, DocCloud: 2,629k, Investigative Dashboard 400k).
-Basic collaborative workflows are slow / Who has the info-document you need is a manual process
-Poorly understood analysis tasks + by dev, anyway. Regarding our experience, journalists don’t need big maps. We asked a lot of questions around what they do with the data. Open question to solve in this conference.
-Poorly understood workflows. What formats does source data come in? Where is the data stored? How well does the OCR work? Metadata, files. 
+## What problem are we trying to solve? (Jonathan Stray)
 
-Three types of solutions:
-	Collaboration models - how (to get) people work (ing) together
-	Interoperability APIs and formats - how the software works together
+_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
+
+* Multiple ongoing platforms projects
+* Nothing interoperates (Ej: OC <-> Investigative Dashboard), protocol or even the concept
+* Duplication of expensive work (Overview: 655k, DocCloud: 2,629k, Investigative Dashboard 400k).
+* Basic collaborative workflows are slow / Who has the info-document you need is a manual process
+* Poorly understood analysis tasks + by dev, anyway. Regarding our experience, journalists don’t need big maps. We asked a lot of questions around what they do with the data. Open question to solve in this conference.
+* Poorly understood workflows. What formats does source data come in? Where is the data stored? How well does the OCR work? Metadata, files. 
+
+**Three types of solutions:**
+* Collaboration models - how (to get) people work (ing) together
+* Interoperability APIs and formats - how the software works together
 		*Requires API’s + standardization
-	Workflow definitions 
+* 	Workflow definitions 
 	
 Sustainability:
 	Why are we writing code? What’s wrong with (every) commercial system?
