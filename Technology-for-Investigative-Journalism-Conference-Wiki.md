@@ -11,6 +11,7 @@ The event ended up with some consensus on goals, organization, and technical app
 **Organisators**
 
 [Supercharging Transparency Mapping / Influence Mapping](http://influencemapping.org/) - Open Society Foundations Project
+
 [OCCRP](https://www.occrp.org/)
 
 **Participants**
