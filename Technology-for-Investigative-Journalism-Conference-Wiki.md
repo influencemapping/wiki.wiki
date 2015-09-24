@@ -1,6 +1,6 @@
-# Welcome to the **Technology for Investigative Journalism Conference Wiki**!
+# Welcome!
 
-This Wiki represents *some* of the knowledge shared in our first conference, which was held at City University, London, September 19-20. 
+This Wiki gathers *some* of the knowledge shared in our first conference, which was held at City University, London, September 19-20. 
 
 The event brought together journalists who specialize in cross-national collaborations and technologists working on tools to support them.
 
