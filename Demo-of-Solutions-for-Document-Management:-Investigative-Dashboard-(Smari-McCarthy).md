@@ -1,3 +1,7 @@
+_Part of "Demos: Solutions for Document Management" (10 minute presentations of existing document platforms)_
+
+--
+
 *About to be launched.
 2.300 registered users, +-100 active / 550k docs, 2.5k research tickets
 Python, Django; Postgress, ElasticSearch, Angular +
