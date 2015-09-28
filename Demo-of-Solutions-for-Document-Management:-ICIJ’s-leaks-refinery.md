@@ -1,4 +1,4 @@
-_Part of "Demos: Solutions for Document Management" (10 minute presentations of existing document platforms)_
+_Part of "Demos: Solutions for Document Management" (10 minute presentations of existing document platforms). Presented by Mar Cabra and Matthew Cuarua._
 
 --
 
