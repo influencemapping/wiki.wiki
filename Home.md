@@ -8,12 +8,34 @@ Everyone doing networked investigative reporting faces similar challenges, inclu
 
 The event ended up with some consensus on goals, organization, and technical approaches.
 
-**Organisators**
-[Supercharging Transparency Mapping / Influence Mapping](http://influencemapping.org/) - Open Society Foundations Project
+### The activities taken place in the conference were:
 
-[OCCRP](https://www.occrp.org/)
+**Saturday, September 19th**
+* Session: "What problems are we trying to solve" (Jonathan Stray)
+_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
+* DEMOS: Solutions for Document Management 
+_10 minute presentations of existing document platforms: DocumentCloud, Overview, Investigative Dashboard, ICIJ, Tamedia._
+* DEMOS: Solutions for Entity Mapping 
+_A quick overview of different influence mapping projects and tools developed and deployed amongst the participants._
+* Session: "Scale, Modeling, Contributions: Lessons from OpenCorporates" (Chris Taggart)
+_OpenCorporates has grown to include 90mio companies, some collected via the Turbot crowd-sourcing mechanism. Chris will share some lessons._
+* Session: "Poplus: Lessons learned" (Tony Bowden)
+_The Poplus project has worked for the last two years to establish tool-sharing and data standards in the parliamentary monitoring domain. What can Investigative Journalism learn from this?_
+* Workshop: Personas / User needs in Investigative Journalism (Miguel Paz)
+_Let's give names to our use cases, as a way to be able to refer to them more targetedly in future conversations. _
+* Session: "Influence Mapping Toolbox Session" (Jun Matsushita)
+Jun will present iilab's work on an Influence Mapping toolbox / set of best practices for newcomers. The session will collect participants feedback on the proposed resource. 
 
-**Participants**
+**Sunday, September 20th**
+
+* Session: "Where are we in 5 years?" (Smari McCarthy, Friedrich Lindenberg)
+_Big picture, brainstorm: What are the major developments that we need to push for in IJ tech? Where are our current boundaries? What are the needs that require a systematic approach?_
+* Session: "Collaboration Models" (Jonathan Stray)
+* Session: "Data Standards" (James McKinney)
+_Looking at the possibilities for standard to increase data interoperability between our datasets and tools, including the idea of a common API for investigative entity mapping tools ("Who's got dirt?")_
+* Unconference: Group discussions.
+
+### Participants
 * Adam Hooper (Overview Project)
 * Andy Lulham (Unlock Democracy / Spinwatch)
 * Annabel Church (Influence Mapping Group)
@@ -44,3 +66,8 @@ The event ended up with some consensus on goals, organization, and technical app
 * Tom Walker (theengineroom)
 * Tony Bowden (EveryPolitician)
 * Will Franklin (The Guardian)
+
+### Organisators
+[Supercharging Transparency Mapping / Influence Mapping](http://influencemapping.org/) - Open Society Foundations Project
+
+[OCCRP](https://www.occrp.org/)
