@@ -13,6 +13,7 @@ Find an advantage to work closely with journalists, because they are able to mot
 Workflow / focus on acquisition of data. Very early stage. 
 
 Process: 
+
 	Google > Abby > Systran > Expert ststem - Temis
 
 		tesseract-ocr -> Translator ^
