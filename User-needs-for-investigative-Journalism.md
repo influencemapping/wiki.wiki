@@ -1,4 +1,4 @@
-## _Let's give names to our use cases, as a way to be able to refer to them more targetedly in future conversations. _
+_Let's give names to our use cases, as a way to be able to refer to them more targetedly in future conversations._
 
 ***
 
