@@ -8,14 +8,14 @@ Everyone doing networked investigative reporting faces similar challenges, inclu
 
 The event ended up with some consensus on goals, organization, and technical approaches.
 
-### The activities taken place in the conference were:
+### Sessions, Workshops & Demo sessions
 
 **Saturday, September 19th**
 * **Session: "What problems are we trying to solve" (Jonathan Stray)**
 _What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
-* **DEMOS: Solutions for Document Management**
+* **Demos: Solutions for Document Management**
 _10 minute presentations of existing document platforms: DocumentCloud, Overview, Investigative Dashboard, ICIJ, Tamedia._
-* **DEMOS: Solutions for Entity Mapping**
+* **Demos: Solutions for Entity Mapping**
 _A quick overview of different influence mapping projects and tools developed and deployed amongst the participants._
 * **Session: "Scale, Modeling, Contributions: Lessons from OpenCorporates" (Chris Taggart)**
 _OpenCorporates has grown to include 90mio companies, some collected via the Turbot crowd-sourcing mechanism. Chris will share some lessons._
