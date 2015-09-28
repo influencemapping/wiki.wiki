@@ -3,12 +3,12 @@ _Part of "Demos: Solutions for Document Management" (10 minute presentations of 
 ***
 
 [Tamedia](http://www.tamedia.ch/en/)
-3k employees + 1 million revenue + media corporation in dif. regional, national media, including magazines
-Offshore leaks w/ICIJ
-Sth easy to input, that extracts the entities, “intelligently”
-60 input languages (using ABBY Api) that gets translated to german, english and french
-Find an advantage to work closely with journalists, because they are able to motivate them to share and also they can avoid bad data behavior
-3 scenarios / (Missing)
+* 3k employees + 1 million revenue + media corporation in dif. regional, national media, including magazines
+* Offshore leaks w/ICIJ
+* Sth easy to input, that extracts the entities, “intelligently”
+* 60 input languages (using ABBY Api) that gets translated to german, english and french
+* Find an advantage to work closely with journalists, because they are able to motivate them to share and also they can avoid bad data behavior
+* 3 scenarios / (Missing)
 
 Workflow / focus on acquisition of data. Very early stage. 
 
@@ -18,7 +18,7 @@ Process:
 
 		tesseract-ocr -> Translator ^
 
-We are trying to develop a good feedback tool, not a tool, that inputs the data. About 30 formats.
+Trying to develop a good feedback tool, not a tool, that inputs the data. About 30 formats.
 
 The platform shows you:
 Information filtered by: people, organization, data publishing date, phone numbers, currencies +
@@ -33,5 +33,5 @@ Plus, set up alerts
 
 **Situation 4**: Document storing, not collaborative (PAPER). Scanning, available for everyone in the organization.
 
-They have a prototype running now, they are thinking about spending 1.5 million Euros.
-For the time they have 20 users, plan in a year to have 150 users. They plan to eventually have 500 users.
+Prototype running now, thinking about spending 1.5 million Euros.
+For the time the tool has 20 users, plan in a year to have 150 users. Tamedia plans to eventually have 500 users.
