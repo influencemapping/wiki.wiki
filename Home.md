@@ -11,19 +11,19 @@ The event ended up with some consensus on goals, organization, and technical app
 ### Sessions, Workshops & Demo sessions
 
 **Saturday, September 19th**
-* **Session: "What problems are we trying to solve" (Jonathan Stray)**
+* [**Session: "What problems are we trying to solve" (Jonathan Stray)**](https://github.com/influencemapping/wiki/wiki/Session:-What-problem-are-we-trying-to-solve%3F)
 _What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
 * **Demos: Solutions for Document Management**
-_10 minute presentations of existing document platforms: DocumentCloud, Overview, Investigative Dashboard, ICIJ, Tamedia._
+_10 minute presentations of existing document platforms: [DocumentCloud](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-DocumentCloud), Overview, [Investigative Dashboard](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-Investigative-Dashboard), [ICIJ](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-ICIJ%E2%80%99s-leaks-refinery), [Tamedia](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-Tamedia-Data-Mining)._
 * **Demos: Solutions for Entity Mapping**
-_A quick overview of different influence mapping projects and tools developed and deployed amongst the participants._
+_A quick overview of different influence mapping projects and tools developed and deployed amongst the participants. Projects presented: [Oligrapher](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Entity-Mapping:-Oligrapher), [NodeMapper](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Entity-Mapping:-NodeMapper) +._
 * **Session: "Scale, Modeling, Contributions: Lessons from OpenCorporates" (Chris Taggart)**
 _OpenCorporates has grown to include 90mio companies, some collected via the Turbot crowd-sourcing mechanism. Chris will share some lessons._
 * **Session: "Poplus: Lessons learned" (Tony Bowden)**
 _The Poplus project has worked for the last two years to establish tool-sharing and data standards in the parliamentary monitoring domain. What can Investigative Journalism learn from this?_
-* **Workshop: Personas / User needs in Investigative Journalism (Miguel Paz)**
+* [**Workshop: Personas / User needs in Investigative Journalism (Miguel Paz)**](https://github.com/influencemapping/wiki/wiki/User-needs-for-investigative-Journalism)
 _Let's give names to our use cases, as a way to be able to refer to them more targetedly in future conversations. _
-* **Session: "Influence Mapping Toolbox Session" (Jun Matsushita)**
+* [**Session: "Influence Mapping Toolbox Session" (Jun Matsushita)**](https://github.com/influencemapping/wiki/wiki/Session:-%22Influence-Mapping-Toolbox-Session%22)
 Jun will present iilab's work on an Influence Mapping toolbox / set of best practices for newcomers. The session will collect participants feedback on the proposed resource. 
 
 **Sunday, September 20th**
