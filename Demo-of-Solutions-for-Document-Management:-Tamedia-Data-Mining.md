@@ -14,6 +14,7 @@ Workflow / focus on acquisition of data. Very early stage.
 
 Process: 
 	Google > Abby > Systran > Expert ststem - Temis
+
 		tesseract-ocr -> Translator ^
 
 We are trying to develop a good feedback tool, not a tool, that inputs the data. About 30 formats.
@@ -24,8 +25,11 @@ You can filter the results by clipboard, maps, hot topics +
 Plus, set up alerts
 
 **Situation 1**: automatization / works very well, but needs improvements
+
 **Situation 2**: Entity extraction 
+
 **Situation 3**: Live monitoring / Not so much for IJ, but pays the bills
+
 **Situation 4**: Document storing, not collaborative (PAPER). Scanning, available for everyone in the organization.
 
 They have a prototype running now, they are thinking about spending 1.5 million Euros.
