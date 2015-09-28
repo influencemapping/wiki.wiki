@@ -58,7 +58,7 @@
 **Federated search**
 * [Investigative Dashboard Search](https://investigativedashboard.org/)
 * Scrappers from multiple sources
-* Who’s got dirt
+* [Who’s got dirt](https://github.com/influencemapping/whos_got_dirt-demo)
 * [Enigma.io](http://enigma.io/)
 
 **Monitoring and alerts**
