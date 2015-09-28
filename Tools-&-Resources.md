@@ -1,75 +1,75 @@
-**Document Management & Respository**
-* Investigative Dashboard
-* Nuix
+**Document Management & Repository**
+* [Investigative Dashboard](https://investigativedashboard.org/)
+* [Nuix](http://www.nuix.com/)
 * [DocumentCloud](https://www.documentcloud.org/home)
-* Blacklight
-* Palantir
-* I2 
-* Overview
+* [Blacklight](http://projectblacklight.org/)
+* [Palantir](https://www.palantir.com/)
+* [I2](http://www-03.ibm.com/software/products/es/ibase) 
+* [Overview](https://www.overviewdocs.com/)
 * [DEVONthink](http://www.devontechnologies.com/products/devonthink/overview.html)
 * Aleph
 
 **Analysis + Visualization**
 * [DocumentCloud](https://www.documentcloud.org/home)
-* Overview
-* Linkurious
-* Oligrapher
-* Saiku
-* Nuix
-* Newsclipse
-* Palantir
-* Tableau
+* [Overview](https://www.overviewdocs.com/)
+* [Linkurious](http://linkurio.us/)
+* [Oligrapher](http://blog.littlesis.org/2014/07/22/introducing-oligrapher-power-mapping-on-littlesis/)
+* [Saiku](http://www.meteorite.bi/products/saiku)
+* [Nuix](http://www.nuix.com/)
+* [Newsclipse](https://github.com/Canvas-Hackathon-Teams/Newsclipse)
+* [Palantir](https://www.palantir.com/)
+* [Tableau](http://www.tableau.com/)
 
 **Languages**
 * Tika
 * Tesseract
-* Stambul
+* Istambul
 * Unicode Encoding Selection
 
 **Publication**
 * [DocumentCloud](https://www.documentcloud.org/home)
 * Vis
-* Oligrapher
-* Tableau
-* Nodemapper
+* [Oligrapher](http://blog.littlesis.org/2014/07/22/introducing-oligrapher-power-mapping-on-littlesis/)
+* [Tableau](http://www.tableau.com/)
+* [Nodemapper](https://github.com/poderomedia/nodemapper)
 
 **Public Data**
-* OpenCorporates
-* Poplus
+* [OpenCorporates](https://opencorporates.com/)
+* [Poplus](http://poplus.org/es/)
 
 **Verificaction**
 * PGP
 
 **T in ETL (Transform)**
-* Tabula
-* Talend
+* [Tabula](http://tabula.technology/)
+* [Talend](https://www.talend.com/)
 * Tika
 * TessMalt 
 * Pentalio 
-* Overview
+* [Overview](https://www.overviewdocs.com/)
 
 **Entities**
-* Open Calais (DocumentCloud)
-* DB Pedia Spotlight
-* Sanford NER
-* Overview
+* [Open Calais (DocumentCloud)](http://new.opencalais.com/)
+* [DB Pedia Spotlight](http://dbpedia-spotlight.github.io/demo/)
+* [Stanford NER](http://nlp.stanford.edu/ner/)
+* [Overview](https://www.overviewdocs.com/)
 * Frelino (?)
 
 **Federated search**
-* Investigative Dashboard Search
+* [Investigative Dashboard Search](https://investigativedashboard.org/)
 * Scrappers from multiple sources
 * Who’s got dirt
-* Enigma.io
+* [Enigma.io](http://enigma.io/)
 
 **Monitoring and alerts**
-* Google Alerts
-* They work for you
-* Slack bots (IRC)
-* Spungge
-* News Diffs
+* [Google Alerts](https://www.google.cl/alerts)
+* [TheyWorkForYou](http://www.theyworkforyou.com/)
+* [Slack bots (IRC)](https://api.slack.com/bot-users)
+* [Spungge](https://www.spundge.com/)
+* [News Diffs](http://newsdiffs.org/)
 * Wikipedia Changer
-* Edgar (US)
+* [Edgar (US)](http://www.edgar-online.com/)
 * Crudestar 
-* Scout (Sunlight)
+* [Scout (Sunlight)](https://scout.sunlightfoundation.com/)
 * Cron + Diff 
-* Google News
+* [Google News](https://news.google.com/)
