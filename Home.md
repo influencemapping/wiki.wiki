@@ -10,7 +10,7 @@ The event ended up with some consensus on goals, organization, and technical app
 
 **Organisators**
 
-![](http://www.influencemapping.org/wp-content/uploads/2015/05/InfluenceMapping3.jpg)
+![](https://iilab.org/images/large/news/influence-mapping.jpg)
 [Supercharging Transparency Mapping / Influence Mapping](http://influencemapping.org/) - Open Society Foundations Project
 
 ![](https://www.occrp.org/templates/occrp/assets/images/logo.jpg)
