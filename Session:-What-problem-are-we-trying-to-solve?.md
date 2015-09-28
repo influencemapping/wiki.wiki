@@ -1,4 +1,5 @@
-_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
+_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model. Presented by Jonathan Stray, Overview.
+_
 
 * Multiple ongoing platforms projects
 * Nothing interoperates (Ej: OC <-> Investigative Dashboard), protocol or even the concept
