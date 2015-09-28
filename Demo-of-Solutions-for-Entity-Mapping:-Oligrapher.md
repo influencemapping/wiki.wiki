@@ -1,6 +1,7 @@
 _Part of "Demos: Solutions for Entity Mapping". Presented by Kevin Connor, LittleSis._
 
 _For the video presentation: https://www.youtube.com/watch?v=ojTSUiF8muE&feature=youtu.be_
+
 _See Oligrapher at: http://littlesis.org/oligrapher_
 
 ***
@@ -35,10 +36,10 @@ A question for us became how can we kind of focus the eye in some parts of the m
 So what we did was develop a tool that allows you to walk through the map and present different parts of a narrative. 
 
 About questions:
-*LittleSis has a Bookmarklet where you are reading an article and adding relationships based on the article. 
-*The data comes from a mix of sources, scrapping and users. 70% are users adding information, 30% staff. 
-*Some media outlets are embedding the maps but not creating that much. We are starting to see more independent journalists and bloggers using it. 
-*Is it one dataset for everyone? Yes, it’s one big dataset for everyone.
+* LittleSis has a Bookmarklet where you are reading an article and adding relationships based on the article. 
+* The data comes from a mix of sources, scrapping and users. 70% are users adding information, 30% staff. 
+* Some media outlets are embedding the maps but not creating that much. We are starting to see more independent journalists and bloggers using it. 
+* Is it one dataset for everyone? Yes, it’s one big dataset for everyone.
 
 **Sample map**: http://littlesis.org/maps/259-profiting-from-ferguson
 
