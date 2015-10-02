@@ -30,7 +30,7 @@ Jun will present iilab's work on an Influence Mapping toolbox / set of best prac
 
 * **Session: "Where are we in 5 years?" (Smari McCarthy, Friedrich Lindenberg)**
 _Big picture, brainstorm: What are the major developments that we need to push for in IJ tech? Where are our current boundaries? What are the needs that require a systematic approach?_
-* **Session: "Collaboration Models" (Jonathan Stray)**
+* [**Session: "Collaboration & Business Models" (Jonathan Stray)**](https://github.com/influencemapping/wiki/wiki/Session:-%22Collaboration-&-Business-Models%22-(Jonathan-Stray))
 * **Session: "Data Standards" (James McKinney)**
 _Looking at the possibilities for standard to increase data interoperability between our datasets and tools, including the idea of a common API for investigative entity mapping tools ("Who's got dirt?")_
 * **Unconference: Group discussions.**
