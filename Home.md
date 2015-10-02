@@ -11,7 +11,7 @@ The event ended up with some consensus on goals, organization, and technical app
 ### Sessions, Workshops & Demo sessions
 
 **Saturday, September 19th**
-* [**Session: "What problems are we trying to solve" (Jonathan Stray)**](https://github.com/influencemapping/wiki/wiki/Session:-What-problem-are-we-trying-to-solve%3F)
+* [**Session: "What problems are we trying to solve" (Jonathan Stray)**](https://github.com/influencemapping/wiki/wiki/Introduction-Session:-What-problem-are-we-trying-to-solve%3F)
 _What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model_
 * **Demos: Solutions for Document Management**
 _10 minute presentations of existing document platforms: [DocumentCloud](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-DocumentCloud), Overview, [Investigative Dashboard](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-Investigative-Dashboard), [ICIJ](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-ICIJ%E2%80%99s-leaks-refinery), [Tamedia](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Document-Management:-Tamedia-Data-Mining)._
