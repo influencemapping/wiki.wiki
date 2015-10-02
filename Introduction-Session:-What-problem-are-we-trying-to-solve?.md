@@ -1,23 +1,40 @@
-_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model. Presented by Jonathan Stray, Overview.
-_
+_What problems are we trying to solve? Why are there so many failed tools and so much overlap? The Who's Got Dirt model. Presented by Jonathan Stray, Overview._
 
-* Multiple ongoing platforms projects
-* Nothing interoperates (Ej: OC <-> Investigative Dashboard), protocol or even the concept
-* Duplication of expensive work (Overview: 655k, DocCloud: 2,629k, Investigative Dashboard 400k).
-* Basic collaborative workflows are slow / Who has the info-document you need is a manual process
-* Poorly understood analysis tasks + by dev, anyway. Regarding our experience, journalists don’t need big maps. We asked a lot of questions around what they do with the data. Open question to solve in this conference.
-* Poorly understood workflows. What formats does source data come in? Where is the data stored? How well does the OCR work? Metadata, files. 
+_See full presentation: https://youtu.be/UwCggnStdEQ_
 
-**Three types of solutions:**
+***
+
+We’ve all been around too much by this sort of naive story that technology is going to change journalism. Specially for big collaborative work, which is our main focus this weekend; just managing who knows what, where is the data and who has it is a huge part of the battle. It’s kind of an unsexy problem, but it’s kind of the real problem.
+
+**Where we are now / Current problems:**
+* **Multiple ongoing platforms projects**
+* **Nothing interoperates** (Ej: OC <-> Investigative Dashboard), we don’t have the protocols or even the concepts that would allow these tools to work together. 
+A lot of the tools available have not sustainability model, don’t interoperate and have not produced the kinds of platforms that we hoped for. This is a problem in many issues, one of these is that these platforms are shockingly expensive to do. 
+* **Duplication of expensive work** (Overview: 655k, DocCloud: 2,629k, Investigative Dashboard 400k).
+Then we have basic workflow problems (interoperability is part of them). Later we’ll hear about Who’s got dirt API, which tries to solve the problem “who should I be talking to”, which crucially separates the problem from who to “can I have an access to these documents”. But right now, if you are collaborating with ten people, and you need information/documents, you send e-mails, which clearly doesn’t scale.
+* **Poorly understood analysis tasks + by dev, anyway** Regarding our experience, journalists don’t need big maps. We asked a lot of questions around what they do with the data. Open question to solve in this conference.
+Overview was set to be a document set analytics platform. So I feel that we succeed but it looks different than we thought, for instance, I thought topic modeling and document clustering was crucial. And it wasn’t.
+The technologists mindset has this idea that we are going to build this tool like “the global map of everything”, but the journalists that we work with usually have the idea of an specific thing they are looking for. Not big maps, but specific information.
+We’ve asked ourselves what the reporters do after they look for the information.
+* **Poorly understood workflows: think about the unsexy stuff.** Where are the files stored? What would it take it to a central repository? Who's is going to enter the metadata? What formats does source data come in? Where is the data stored? How well does the OCR work? 
+Stuff you can only learn from intensive user testing.
+
+**Three categories of solutions:**
+
 * Collaboration models - how (to get) people work (ing) together
 * Interoperability APIs and formats - how the software works together
 		*Requires API’s + standardization
-* 	Workflow definitions 
+* Workflow definitions: what should the software do?
 	
-**Sustainability**:
+**Sustainability**
+
+There is a model that puts bread in technologists and journalists mouths forever.
+
 * Why are we writing code? What’s wrong with (every) commercial system?
 * Grants are not a great long term funding model
-* Business models
+* What’s the problem with Palantir, or any other commercial spinoffs? What business models could sustain this work?
+
+***
 
 **Thoughts**
 * Drew Sullivan: Technology is going to drive the form of journalism in the future, we have to talk with journalists, work together.
