@@ -33,7 +33,7 @@ _Big picture, brainstorm: What are the major developments that we need to push f
 * [**Session: "Collaboration & Business Models" (Jonathan Stray)**](https://github.com/influencemapping/wiki/wiki/Session:-%22Collaboration-&-Business-Models%22)
 * [**Session: "Data Standards + Who's Got Dirt? API" (James McKinney)**](https://github.com/influencemapping/wiki/wiki/Session:-%22Data-Standards---Who's-Got-Dirt%3F-API%22)
 _Looking at the possibilities for standard to increase data interoperability between our datasets and tools, including the idea of a common API for investigative entity mapping tools: "Who's Got Dirt?"_
-* **Unconference: Group discussions.**
+* [**Unconference: Group discussions.**](https://github.com/influencemapping/wiki/wiki/Unconference:-Group-discussions)
 
 ### Participants
 * Adam Hooper (Overview Project)
