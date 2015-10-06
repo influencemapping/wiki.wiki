@@ -7,7 +7,7 @@ During the afternoon,the different groups worked on:
 * Secure Communications
 * Requirements, users and usability	
 			
-Other topics:
+Other topics mentioned for discussion were:
 * Make content talk to each other
 * Packaging doc proc pieces
 * Monitoring and alertings
