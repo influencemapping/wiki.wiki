@@ -19,7 +19,7 @@ _10 minute presentations of existing document platforms: [DocumentCloud](https:/
 _A quick overview of different influence mapping projects and tools developed and deployed amongst the participants. Demos: [Oligrapher](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Entity-Mapping:-Oligrapher), [NodeMapper](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Entity-Mapping:-NodeMapper) and [Paul Radu](https://github.com/influencemapping/wiki/wiki/Demo-of-Solutions-for-Entity-Mapping:-Paul-Radu)._
 * **[Session: "Scale, Modeling, Contributions: Lessons from OpenCorporates" (Chris Taggart)](https://github.com/influencemapping/wiki/wiki/Session:-%22Scale,-Modeling,-Contributions:-Lessons-from-OpenCorporates%22)**
 _OpenCorporates has grown to include 90mio companies, some collected via the Turbot crowd-sourcing mechanism. Chris will share some lessons._
-* **Session: "Poplus: Lessons learned" (Tony Bowden)**
+* [**Session: "Poplus: Lessons learned" (Tony Bowden)**](https://github.com/influencemapping/wiki/wiki/Session:-%22Poplus:-Lessons-learned%22)
 _The Poplus project has worked for the last two years to establish tool-sharing and data standards in the parliamentary monitoring domain. What can Investigative Journalism learn from this?_
 * [**Workshop: Personas / User needs in Investigative Journalism (Miguel Paz)**](https://github.com/influencemapping/wiki/wiki/User-needs-for-investigative-Journalism)
 _Let's give names to our use cases, as a way to be able to refer to them more targetedly in future conversations. _
